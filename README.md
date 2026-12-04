@@ -37,7 +37,7 @@ Software Engineering
 $ currently_focusing_on
 Building practical applications
 Problem solving
-Exploring AI-powered solutions
+Exploring AI-powered solutions 
 ```
 </details>
 
